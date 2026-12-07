@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/0125-valid-palindrome) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
@@ -39,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
