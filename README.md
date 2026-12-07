@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Tree
 |  |
@@ -30,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3331-find-subtree-sizes-after-changes](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/3331-find-subtree-sizes-after-changes) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RaunakKumar-byte/DailyLeetcodeChallenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
